@@ -14,7 +14,7 @@ Completed the 42 Common Core and all its required projects.
 
 ### 🏅 RNCP Track
 
-🎯 Working towards the **RNCP Level 7 title** (Master's level), specialization **Database Architecture & Data**
+🎯 Working towards the **RNCP Level 7 title** (Master's level)
 
 ### 🚀 Post-Common Core
 
